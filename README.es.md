@@ -228,6 +228,31 @@ Consulta [bibliotecas.md](bibliotecas.md) para ver las instalaciones, licencias 
 
 Una nota alta no demuestra accesibilidad completa, calidad del contenido ni resultados para el negocio.
 
+## Cuánto cuesta
+
+La guía, el kit y la prueba son gratis, y la prueba funciona en tu computadora sin cuenta y sin cobro por uso. Solo gastas si quieres que Claude Code rehaga el diseño: en ese caso necesitas tener acceso a él, y el trabajo consume el límite de tu plan. Consulta el precio en el sitio oficial.
+
+- **🧠 IA:** Con la skill instalada, Claude Code explica la nota, elige la dirección visual y reescribe el diseño y los textos genéricos. Esto gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** La prueba lee tu página, busca 8 señales, le da una nota de 0 a 10 y guarda la lista de correcciones. Funciona con Node.js, sin gastar IA.
+
+## Qué incluye el kit
+
+Este kit te ayuda a descubrir qué hace que tu sitio tenga cara de IA, ver cómo corregir cada señal y medir de nuevo después del cambio. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Prueba de la cara de IA](checar.js)**: lee el HTML y el CSS de tu página, busca ocho señales de sitio genérico y le da una nota de 0 a 10.
+- **[Lista de lo que hay que corregir](skill/sem-cara-de-ia/scripts/checar.js)**: guarda, cuando lo pides, un archivo con cada señal encontrada, dónde está, por qué pesa y cómo corregirla.
+- **[Skill para Claude Code (en portugués)](skill/sem-cara-de-ia/SKILL.md)**: guía a Claude Code para medir el sitio, rehacer el diseño en una copia, medir de nuevo y mostrar el antes y el después.
+- **[Cinco direcciones visuales (en portugués)](skill/sem-cara-de-ia/referencias/direcoes.md)**: muestra cinco estilos con fuentes, colores, esquinas y encabezado de la página, y dice con qué tipo de negocio combina cada uno.
+- **[Ficha de las 8 señales (en portugués)](skill/sem-cara-de-ia/referencias/sinais.md)**: explica cuándo se activa cada señal, cuánto le quita a la nota, por qué molesta y cómo corregirla.
+
+**Lo que viene incluido**
+
+- **[Lista de bibliotecas verificadas (en portugués)](bibliotecas.md)**: reúne componentes de interfaz e íconos listos para usar, con licencia, sitio oficial e instalación, y avisa cuál no es abierta.
+- **[Tres páginas de ejemplo](exemplos)**: muestra una carpintería ficticia antes (nota 0) y después (nota 10), y una página con clases de Tailwind (nota 0).
+- **[Pruebas del programa](tests)**: verifica si cada señal se activa en el momento correcto, si los ejemplos quedan en el rango de nota esperado y si los comandos responden.
+
 ## El proceso, de principio a fin
 
 1. **🧠 tú — indica el sitio y conserva el original.** Trabaja en una copia o, en un repositorio Git, usa `git switch -c revisao-visual`. Separa los datos confirmados, las fotos propias y el siguiente paso que debe dar la persona. Si el sitio depende de JavaScript, obtén HTML prerenderizado mediante el proceso del proyecto.

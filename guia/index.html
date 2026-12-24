@@ -129,7 +129,7 @@
   .radar b{color:var(--txt)}
   nav .brand{white-space:nowrap}
 
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 <body>
 <nav><div class="wrap">
 <a class="brand" href="#top"><span class="emoji">🔍</span> sem-cara-de-ia</a>
@@ -166,7 +166,7 @@
 </div>
 </header>
 <section class="resumo" id="resumo"><div class="wrap">
-<span class="chip">Em resumo</span>
+<span class="kicker chip">Para que serve este kit</span>
 <p>Quem faz site com IA costuma receber a mesma página: fundo roxo e azul, três caixinhas iguais, emoji no lugar de ícone e frases como "revolucione o seu negócio". O visitante já viu isso mil vezes e liga o seu negócio a um modelo pronto. O <strong>teste da cara de IA</strong> é um kit grátis que lê a sua página, procura esses sinais, dá uma nota de 0 a 10 e diz como corrigir cada um. Ele roda no seu computador, sem conta e sem enviar nada para fora. Vem com uma skill para o Claude Code refazer o visual por você e com uma lista de bibliotecas abertas conferidas.</p>
 <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Sem cara de IA: nota de 0 a 10, gradiente roxo-azul, uma fonte só, emoji no lugar de ícone, antes e depois, skill para o Claude Code" loading="lazy" src="assets/banner-grade.jpg" style="width:100%;display:block"/></figure>
 </div></section>
@@ -283,6 +283,52 @@
 </div>
 <p class="sub" style="margin-top:18px">A nota começa em 10 e perde o peso de cada sinal que dispara (1 ou 1,5 ponto). Abaixo de 7, o visitante percebe. Código de saída: <code>0</code> com nota 7 ou mais, <code>1</code> abaixo de 7, <code>2</code> em erro de entrada. As regras exatas estão em <a href="https://github.com/inematds/sem-cara-de-ia/blob/main/skill/sem-cara-de-ia/referencias/sinais.md" rel="noopener" target="_blank">referencias/sinais.md</a>.</p>
 </div></section>
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia, o kit e o teste são gratuitos, e o teste roda no seu computador sem conta e sem cobrança por uso. Você só gasta se quiser que o Claude Code refaça o visual: aí precisa ter acesso a ele, e o trabalho consome o limite do seu plano. Confira o preço no site oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Com a skill instalada, o Claude Code explica a nota, escolhe a direção visual e reescreve o visual e os textos genéricos. Isso gasta o limite do seu plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>O teste lê sua página, procura 8 sinais, dá a nota de 0 a 10 e salva a lista de correções. Roda com Node.js, sem gastar IA.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Baixar o kit e, se quiser a ajuda da IA, copiar a skill para o Claude Code</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">grátis</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Rodar o teste na sua página e ver a nota</td><td data-l="Quem faz">⚙️ programa</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Salvar a lista do que corrigir</td><td data-l="Quem faz">⚙️ programa</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Escolher uma direção visual e refazer o visual e os textos genéricos</td><td data-l="Quem faz">🧠 IA (Claude Code com a skill)</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Rodar o teste de novo até a nota 8 ou mais</td><td data-l="Quem faz">⚙️ programa</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Conferir a página no celular e no computador e preencher os dados que faltam</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+</table></div>
+<p class="cu-n">Dá para usar só o teste e corrigir à mão, sem gastar IA; com a skill, páginas grandes e várias rodadas de ajuste gastam mais do limite.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você descobrir o que deixa o seu site com cara de IA, ver como corrigir cada sinal e medir de novo depois da mudança. Para isso, você recebe tudo o que está na lista abaixo. É grátis e roda no seu computador com Node.js 18 ou mais novo; a skill é para quem usa o Claude Code.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Teste da cara de IA</strong><span>lê o HTML e o CSS da sua página, procura oito sinais de site genérico e dá uma nota de 0 a 10.</span></div></li>
+<li><div><strong>Lista do que corrigir</strong><span>salva, quando você pede, um arquivo com cada sinal achado, onde ele está, por que pesa e como corrigir.</span></div></li>
+<li><div><strong>Skill para o Claude Code</strong><span>orienta o Claude Code a medir o site, refazer o visual numa cópia, medir de novo e mostrar o antes e depois.</span></div></li>
+<li><div><strong>Cinco direções visuais</strong><span>mostra cinco estilos com fontes, cores, cantos e topo da página, e diz com que tipo de negócio cada um combina.</span></div></li>
+<li><div><strong>Ficha dos 8 sinais</strong><span>explica quando cada sinal dispara, quanto ele tira da nota, por que incomoda e como corrigir.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Lista de bibliotecas conferidas</strong><span>reúne peças prontas de tela e ícones, com licença, site oficial e instalação, e avisa qual não é aberta.</span></div></li>
+<li><div><strong>Três páginas de exemplo</strong><span>mostra uma marcenaria fictícia antes (nota 0) e depois (nota 10), e uma página com classes Tailwind (nota 0).</span></div></li>
+<li><div><strong>Testes do programa</strong><span>confere se cada sinal dispara na hora certa, se os exemplos ficam na faixa de nota esperada e se os comandos respondem.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
 <section id="pre"><div class="wrap">
 <span class="chip">Pré-requisitos</span>
 <h2>O que você precisa</h2>

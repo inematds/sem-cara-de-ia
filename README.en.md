@@ -228,6 +228,31 @@ See [bibliotecas.md](bibliotecas.md) for installations, licenses, and integratio
 
 A high score does not prove full accessibility, content quality, or business results.
 
+## How much it costs
+
+The guide, the kit, and the test are free, and the test runs on your computer with no account and no usage fees. You only spend anything if you want Claude Code to redesign the site: in that case you need access to it, and the work uses up your plan's limit. Check the price on the official website.
+
+- **🧠 AI:** With the skill installed, Claude Code explains the score, picks the visual direction, and rewrites the design and the generic copy. This uses up your plan's limit.
+- **⚙️ Software, no AI:** The test reads your page, looks for 8 signals, gives it a score from 0 to 10, and saves the list of fixes. It runs on Node.js, without using any AI.
+
+## What’s in the kit
+
+This kit helps you find out what makes your site look AI-made, see how to fix each signal, and measure again after the change. Here’s what you get:
+
+**The main pieces**
+
+- **[AI look test](checar.js)**: reads your page's HTML and CSS, looks for eight signals of a generic site, and gives it a score from 0 to 10.
+- **[List of what to fix](skill/sem-cara-de-ia/scripts/checar.js)**: saves, when you ask, a file with each signal found, where it is, why it matters, and how to fix it.
+- **[Skill for Claude Code (in Portuguese)](skill/sem-cara-de-ia/SKILL.md)**: guides Claude Code to measure the site, redesign a copy of it, measure again, and show the before and after.
+- **[Five visual directions (in Portuguese)](skill/sem-cara-de-ia/referencias/direcoes.md)**: shows five styles with fonts, colors, corners, and page header, and tells you what kind of business each one suits.
+- **[Guide to the 8 signals (in Portuguese)](skill/sem-cara-de-ia/referencias/sinais.md)**: explains when each signal is triggered, how much it takes off the score, why it bothers visitors, and how to fix it.
+
+**What comes with it**
+
+- **[List of verified libraries (in Portuguese)](bibliotecas.md)**: gathers ready-made interface components and icons, with license, official site, and installation, and flags which ones are not open source.
+- **[Three example pages](exemplos)**: shows a fictional woodworking shop before (score 0) and after (score 10), and a page with Tailwind classes (score 0).
+- **[Tests for the program](tests)**: checks whether each signal is triggered at the right time, whether the examples land in the expected score range, and whether the commands respond.
+
 ## The process, from start to finish
 
 1. **🧠 you — identify the site and preserve the original.** Work on a copy or, in a Git repository, use `git switch -c revisao-visual`. Separate confirmed facts, your own photos, and the next step the visitor should take. If the site depends on JavaScript, obtain pre-rendered HTML through the project's process.

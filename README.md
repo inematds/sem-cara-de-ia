@@ -226,6 +226,31 @@ Veja [bibliotecas.md](bibliotecas.md) para instalações, licenças e integraç�
 
 Uma nota alta não comprova acessibilidade completa, qualidade do conteúdo ou resultado para o negócio.
 
+## Quanto custa
+
+O guia, o kit e o teste são gratuitos, e o teste roda no seu computador sem conta e sem cobrança por uso. Você só gasta se quiser que o Claude Code refaça o visual: aí precisa ter acesso a ele, e o trabalho consome o limite do seu plano. Confira o preço no site oficial.
+
+- **🧠 IA:** Com a skill instalada, o Claude Code explica a nota, escolhe a direção visual e reescreve o visual e os textos genéricos. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O teste lê sua página, procura 8 sinais, dá a nota de 0 a 10 e salva a lista de correções. Roda com Node.js, sem gastar IA.
+
+## O que vem no kit
+
+Este kit serve para você descobrir o que deixa o seu site com cara de IA, ver como corrigir cada sinal e medir de novo depois da mudança. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Teste da cara de IA](checar.js)**: lê o HTML e o CSS da sua página, procura oito sinais de site genérico e dá uma nota de 0 a 10.
+- **[Lista do que corrigir](skill/sem-cara-de-ia/scripts/checar.js)**: salva, quando você pede, um arquivo com cada sinal achado, onde ele está, por que pesa e como corrigir.
+- **[Skill para o Claude Code](skill/sem-cara-de-ia/SKILL.md)**: orienta o Claude Code a medir o site, refazer o visual numa cópia, medir de novo e mostrar o antes e depois.
+- **[Cinco direções visuais](skill/sem-cara-de-ia/referencias/direcoes.md)**: mostra cinco estilos com fontes, cores, cantos e topo da página, e diz com que tipo de negócio cada um combina.
+- **[Ficha dos 8 sinais](skill/sem-cara-de-ia/referencias/sinais.md)**: explica quando cada sinal dispara, quanto ele tira da nota, por que incomoda e como corrigir.
+
+**O que vem junto**
+
+- **[Lista de bibliotecas conferidas](bibliotecas.md)**: reúne peças prontas de tela e ícones, com licença, site oficial e instalação, e avisa qual não é aberta.
+- **[Três páginas de exemplo](exemplos)**: mostra uma marcenaria fictícia antes (nota 0) e depois (nota 10), e uma página com classes Tailwind (nota 0).
+- **[Testes do programa](tests)**: confere se cada sinal dispara na hora certa, se os exemplos ficam na faixa de nota esperada e se os comandos respondem.
+
 ## O processo, do início ao fim
 
 1. **🧠 você — indique o site e preserve o original.** Trabalhe numa cópia ou, em um repositório Git, use `git switch -c revisao-visual`. Separe fatos confirmados, fotos próprias e o próximo passo que a pessoa deve dar. Se o site depende de JavaScript, obtenha HTML pré-renderizado pelo processo do projeto.
